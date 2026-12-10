@@ -43,18 +43,15 @@
   </a>
 </p>
 
-**Direct link:** <https://jeduai-app.space-z.ai/downloads/jeduai.apk>
 *(mirror of the latest build in this repo: [`public/downloads/jeduai.apk`](public/downloads/jeduai.apk) → [raw download](https://github.com/Somesh4206/JeduAI-app/raw/main/public/downloads/jeduai.apk))*
 
 1. **Tap the link** (or scan the QR) on your Android phone — the ~42 KB `.apk` downloads instantly.
 2. **Open the file** and allow *"Install unknown apps"* if asked (it's a direct download, not from the Play Store).
 3. **Open JeduAI** — the server is **pre-configured**, so it connects automatically. Just sign in (or create an account) and start learning. **No address to type, ever.**
 
-> The app is locked to [`https://jeduai-app.space-z.ai`](https://jeduai-app.space-z.ai/) — your account and data stay on that server. It's a real, signed, zero-dependency native WebView client built from [`android/`](android/) in this repo (Android 7.0+, 42 KB).
 
 ### 🍎 iPhone & iPad
 
-**Works today — no App Store needed:** open **[https://jeduai-app.space-z.ai](https://jeduai-app.space-z.ai/)** in **Safari** → tap **Share** → **Add to Home Screen**. You get a full-screen app with the JeduAI icon — same account, same data, works offline.
 
 **Native Swift client:** a complete UIKit + WKWebView Xcode project (same locked-server architecture as the Android app, with the iOS share sheet, pull-to-refresh, document picker and offline screen) is ready in [`ios/`](ios/) — open it in Xcode and run it on your device with a **free Apple ID**, or distribute via TestFlight/App Store. See [`ios/README.md`](ios/README.md).
 
